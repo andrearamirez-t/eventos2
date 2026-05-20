@@ -1,0 +1,8 @@
+{
+  "name": "KUN Eventos 5",
+  "description": "Aplicación para ver el mapa del evento, escanear códigos QR en estaciones y seguir el progreso de visitas.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
